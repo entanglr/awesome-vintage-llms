@@ -20,6 +20,7 @@ These models are interesting because they enable, among other things:
   - [Machina Mirabilis / GPT-1900 (2026)](#machina-mirabilis--gpt-1900-2026)
   - [Mr. Chatterbox (2026)](#mr-chatterbox-2026)
   - [Talkie-1930 (2026)](#talkie-1930-2026)
+  - [Nekyia & Symposion (2026)](#nekyia--symposion-2026)
 - [Related reading](#related-reading)
 - [Contributing](#contributing)
 - [License](#license)
@@ -91,6 +92,16 @@ The largest publicly released vintage LLM to date: a **13B-parameter** model tra
 - 🤗 Source models: [talkie-lm/talkie-1930-13b-base](https://huggingface.co/talkie-lm/talkie-1930-13b-base) · [talkie-lm/talkie-1930-13b-it](https://huggingface.co/talkie-lm/talkie-1930-13b-it) · [talkie-lm/talkie-web-13b-base](https://huggingface.co/talkie-lm/talkie-web-13b-base) (modern-comparison twin)
 - 📝 Coverage: [Benjamin Breen — "Are 'Vintage LLMs' the start of a new humanistic field?"](https://resobscura.substack.com/p/are-vintage-llms-the-start-of-a-new) · [Sesame Disk](https://sesamedisk.com/talkie-1930-vintage-language-model/) · [Let's Data Science](https://letsdatascience.com/news/talkie-releases-13b-vintage-language-model-trained-on-1930s-757bdb99)
 - 💬 Hacker News: [Talkie: a 13B vintage language model from 1930](https://news.ycombinator.com/item?id=47927903)
+
+### Nekyia & Symposion (2026)
+
+A family of seven small language models (306M–1.36B parameters) trained from random weights by **Ordos Research** on strictly dated pre-modern corpora across classical languages, with all post-cutoff and undated works dropped prior to training. The lineup spans **Ancient Greek (≤ 610 CE)** (`Eidolon`, 975M with live BM25 retrieval, `<λογισμός>` deliberation, and GRPO; `Akhilleus`, 324M Greek/Latin, 0% synthetic), **Classical Chinese (≤ 1279 CE)** (`Zhaohun` / 招魂, 1.36B with BM25 retrieval, `<思>` deliberation, GRPO, and a protected Song Chan voice; `Dongpo` / 東坡, 306M, 0% synthetic), **Pre-Meiji Japanese (≤ 1867 CE)** (`Mugen` / 夢幻, 931M stock `Qwen3.5` 3:1 Gated DeltaNet hybrid, 0%-synthetic base), **medieval European languages (≤ 1450 CE)** (`Virgilio`, 894M, 0% synthetic across Medieval Latin, Trecento Italian, Old French, and Middle English), and **multilingual antiquity (≤ 610 CE)** (`Teiresias`, 324M across 20+ ancient languages). Every flagship checkpoint is audited on anachronism quarantine probes (8/8 to 10/10 clean). The companion **Symposion** project uses these disjoint-cutoff models for cross-civilizational representation geometry (*Plato's Key* and interactive 2-/3-way Meaning Atlases), activation steering, and a live 10-zone pixel habitat accessible via Remote MCP.
+
+- 💻 GitHub: [conorreid/nekyia](https://github.com/conorreid/nekyia) · [conorreid/symposion](https://github.com/conorreid/symposion) · [conorreid/ruchan-bench](https://github.com/conorreid/ruchan-bench)
+- 🌐 Website / live demos: [ordosresearch.com/nekyia](https://ordosresearch.com/nekyia/) · [live consultation](https://ordosresearch.com/consult/) (Eidolon, Zhaohun, Mugen, Virgilio) · [Symposion World](https://ordosresearch.com/symposion/world/) · [3-Way Meaning Atlas](https://ordosresearch.com/symposion/tri-atlas/)
+- 📄 Research & paper: [Symposion Journal (Logs 001–014)](https://ordosresearch.com/symposion/) · [*Plato's Key Across Three Disjoint Civilizations* (PDF)](https://ordosresearch.com/symposion/log-011/platos_key_zero_overlap.pdf) · [RuChan-Bench](https://ordosresearch.com/ruchan/)
+- 🤗 Source models & GGUFs: [ordos-research](https://huggingface.co/ordos-research) ([Eidolon](https://huggingface.co/ordos-research/nekyia-eidolon) · [Zhaohun](https://huggingface.co/ordos-research/nekyia-zhaohun) · [Mugen](https://huggingface.co/ordos-research/nekyia-mugen) · [Virgilio](https://huggingface.co/ordos-research/nekyia-virgilio) · [Akhilleus](https://huggingface.co/ordos-research/nekyia-akhilleus) · [Dongpo](https://huggingface.co/ordos-research/nekyia-dongpo) · [Teiresias](https://huggingface.co/ordos-research/nekyia-teiresias))
+- 🤗 Hugging Face Spaces: [calgach/nekyia-eidolon](https://huggingface.co/spaces/calgach/nekyia-eidolon) · [calgach/nekyia-zhaohun](https://huggingface.co/spaces/calgach/nekyia-zhaohun)
 
 ## Related reading
 
